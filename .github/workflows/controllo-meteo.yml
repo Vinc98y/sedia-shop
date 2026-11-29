@@ -1,0 +1,47 @@
+# Controllo giornaliero del proxy meteo di Sedia.
+# Se MET Norway ha risposto 203 (versione dell'API in dismissione) o 403 (accesso negato),
+# apre una issue in questo repository e menziona il proprietario: GitHub manda un'email.
+# Gira una volta al giorno a un minuto "non tondo" (07:23 UTC), come chiedono i termini di MET Norway.
+name: Controllo meteo
+
+on:
+  schedule:
+    - cron: "23 7 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Legge lo stato del proxy
+        id: stato
+        run: |
+          json=$(curl -fsS --max-time 30 https://sedia-meteo.vinc98y.workers.dev/stato || echo '{}')
+          echo "Stato: $json"
+          echo "deprecato=$(echo "$json" | jq -r '.deprecato // empty')" >> "$GITHUB_OUTPUT"
+          echo "bloccato=$(echo "$json" | jq -r '.bloccato // empty')" >> "$GITHUB_OUTPUT"
+
+      - name: Avvisa se MET ha risposto 203 (dismissione)
+        if: steps.stato.outputs.deprecato != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUANDO: ${{ steps.stato.outputs.deprecato }}
+        run: |
+          titolo="Meteo: MET Norway segnala che la versione di Locationforecast è in dismissione (203)"
+          if [ -z "$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "$titolo in:title" --json number --jq '.[].number')" ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "$titolo" --body "@${{ github.repository_owner }} il proxy meteo ha ricevuto una risposta 203 da MET Norway il $QUANDO: la versione di Locationforecast che usiamo verrà spenta, di solito dopo circa un mese. Va aggiornato l'indirizzo nel proxy (proxy/src/index.js). Gli utenti non vedono niente."
+          fi
+
+      - name: Avvisa se MET ha risposto 403 (accesso negato)
+        if: steps.stato.outputs.bloccato != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUANDO: ${{ steps.stato.outputs.bloccato }}
+        run: |
+          titolo="Meteo: MET Norway ha rifiutato le richieste del proxy (403)"
+          if [ -z "$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "$titolo in:title" --json number --jq '.[].number')" ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "$titolo" --body "@${{ github.repository_owner }} il proxy meteo ha ricevuto una risposta 403 da MET Norway il $QUANDO. Di solito vuol dire User-Agent non accettato o termini non rispettati: va controllato. Nel frattempo il proxy si ferma un'ora alla volta e l'app usa l'ultima previsione salvata o il meteo manuale."
+          fi
