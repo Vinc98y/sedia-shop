@@ -2,12 +2,12 @@
  "formato": 1,
  "aggiornato": "2026-11-29",
  "valuta": "EUR",
- "note": "Prezzi indicativi in euro: prezzo tipico in negozio a nuovo per fascia di marca e categoria. Valori di partenza da verificare e correggere.",
+ "note": "Prezzi indicativi in euro: prezzo tipico in negozio a nuovo per fascia di marca e categoria. Prima versione stimata, controllata il 29/11/2026 su un campione di prezzi reali (vedi docs/guida-valori.md).",
  "prezzi": {
   "tshirt": {
    "economica": [
-    5,
-    15
+    3,
+    12
    ],
    "media": [
     15,
@@ -18,7 +18,7 @@
     110
    ],
    "lusso": [
-    200,
+    250,
     650
    ]
   },
@@ -97,7 +97,7 @@
   "pantaloni": {
    "economica": [
     15,
-    35
+    40
    ],
    "media": [
     30,
@@ -162,8 +162,8 @@
     700
    ],
    "lusso": [
-    1200,
-    4000
+    900,
+    3500
    ]
   },
   "scarpe": {
@@ -180,8 +180,8 @@
     300
    ],
    "lusso": [
-    500,
-    1500
+    450,
+    1300
    ]
   },
   "accessori": {
@@ -225,12 +225,12 @@
   "lusso": 1.6,
   "premium": 1.15,
   "media": 0.9,
-  "economica": 0.6,
+  "economica": 0.5,
   "sconosciuta": 0.85
  },
  "anni": {
-  "per_anno": 0.92,
-  "minimo": 0.6
+  "per_anno": 0.88,
+  "minimo": 0.5
  },
  "marche": [
   {
@@ -423,7 +423,7 @@
   },
   {
    "nome": "Levi's",
-   "fascia": "media",
+   "fascia": "premium",
    "alias": [
     "LEVIS",
     "LEVI STRAUSS"
