@@ -1,0 +1,823 @@
+{
+ "formato": 1,
+ "aggiornato": "2026-11-29",
+ "valuta": "EUR",
+ "note": "Prezzi indicativi in euro: prezzo tipico in negozio a nuovo per fascia di marca e categoria. Valori di partenza da verificare e correggere.",
+ "prezzi": {
+  "tshirt": {
+   "economica": [
+    5,
+    15
+   ],
+   "media": [
+    15,
+    40
+   ],
+   "premium": [
+    40,
+    110
+   ],
+   "lusso": [
+    200,
+    650
+   ]
+  },
+  "camicia": {
+   "economica": [
+    12,
+    30
+   ],
+   "media": [
+    30,
+    70
+   ],
+   "premium": [
+    70,
+    180
+   ],
+   "lusso": [
+    300,
+    900
+   ]
+  },
+  "maglia": {
+   "economica": [
+    15,
+    35
+   ],
+   "media": [
+    30,
+    80
+   ],
+   "premium": [
+    80,
+    250
+   ],
+   "lusso": [
+    400,
+    1500
+   ]
+  },
+  "blazer": {
+   "economica": [
+    30,
+    70
+   ],
+   "media": [
+    70,
+    180
+   ],
+   "premium": [
+    180,
+    600
+   ],
+   "lusso": [
+    1200,
+    3500
+   ]
+  },
+  "vestito": {
+   "economica": [
+    15,
+    40
+   ],
+   "media": [
+    40,
+    120
+   ],
+   "premium": [
+    120,
+    400
+   ],
+   "lusso": [
+    800,
+    3500
+   ]
+  },
+  "pantaloni": {
+   "economica": [
+    15,
+    35
+   ],
+   "media": [
+    30,
+    90
+   ],
+   "premium": [
+    90,
+    250
+   ],
+   "lusso": [
+    400,
+    1200
+   ]
+  },
+  "eleganti": {
+   "economica": [
+    20,
+    45
+   ],
+   "media": [
+    40,
+    110
+   ],
+   "premium": [
+    110,
+    300
+   ],
+   "lusso": [
+    500,
+    1300
+   ]
+  },
+  "gonna": {
+   "economica": [
+    10,
+    30
+   ],
+   "media": [
+    25,
+    70
+   ],
+   "premium": [
+    70,
+    200
+   ],
+   "lusso": [
+    400,
+    1300
+   ]
+  },
+  "giacca": {
+   "economica": [
+    30,
+    80
+   ],
+   "media": [
+    70,
+    200
+   ],
+   "premium": [
+    200,
+    700
+   ],
+   "lusso": [
+    1200,
+    4000
+   ]
+  },
+  "scarpe": {
+   "economica": [
+    15,
+    45
+   ],
+   "media": [
+    50,
+    130
+   ],
+   "premium": [
+    120,
+    300
+   ],
+   "lusso": [
+    500,
+    1500
+   ]
+  },
+  "accessori": {
+   "economica": [
+    5,
+    20
+   ],
+   "media": [
+    15,
+    60
+   ],
+   "premium": [
+    50,
+    200
+   ],
+   "lusso": [
+    250,
+    2500
+   ]
+  }
+ },
+ "condizioni": {
+  "nuovo": [
+   0.45,
+   0.65
+  ],
+  "come_nuovo": [
+   0.3,
+   0.5
+  ],
+  "buono": [
+   0.18,
+   0.35
+  ],
+  "usato": [
+   0.08,
+   0.2
+  ]
+ },
+ "rivendita_fascia": {
+  "lusso": 1.6,
+  "premium": 1.15,
+  "media": 0.9,
+  "economica": 0.6,
+  "sconosciuta": 0.85
+ },
+ "anni": {
+  "per_anno": 0.92,
+  "minimo": 0.6
+ },
+ "marche": [
+  {
+   "nome": "Primark",
+   "fascia": "economica"
+  },
+  {
+   "nome": "H&M",
+   "fascia": "economica",
+   "alias": [
+    "H & M",
+    "HM"
+   ]
+  },
+  {
+   "nome": "Shein",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Terranova",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Pepco",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Kiabi",
+   "fascia": "economica"
+  },
+  {
+   "nome": "OVS",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Piazza Italia",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Decathlon",
+   "fascia": "economica"
+  },
+  {
+   "nome": "C&A",
+   "fascia": "economica"
+  },
+  {
+   "nome": "New Yorker",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Takko",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Deichmann",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Tezenis",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Alcott",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Upim",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Sinsay",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Bershka",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Pull&Bear",
+   "fascia": "economica",
+   "alias": [
+    "PULL & BEAR",
+    "PULL AND BEAR"
+   ]
+  },
+  {
+   "nome": "Stradivarius",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Calzedonia",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Bata",
+   "fascia": "economica"
+  },
+  {
+   "nome": "Zara",
+   "fascia": "media"
+  },
+  {
+   "nome": "Mango",
+   "fascia": "media"
+  },
+  {
+   "nome": "Uniqlo",
+   "fascia": "media"
+  },
+  {
+   "nome": "Benetton",
+   "fascia": "media"
+  },
+  {
+   "nome": "Sisley",
+   "fascia": "media"
+  },
+  {
+   "nome": "Guess",
+   "fascia": "media"
+  },
+  {
+   "nome": "Geox",
+   "fascia": "media"
+  },
+  {
+   "nome": "Superga",
+   "fascia": "media"
+  },
+  {
+   "nome": "Converse",
+   "fascia": "media"
+  },
+  {
+   "nome": "Vans",
+   "fascia": "media"
+  },
+  {
+   "nome": "Puma",
+   "fascia": "media"
+  },
+  {
+   "nome": "Adidas",
+   "fascia": "media"
+  },
+  {
+   "nome": "Nike",
+   "fascia": "media"
+  },
+  {
+   "nome": "New Balance",
+   "fascia": "media"
+  },
+  {
+   "nome": "Fila",
+   "fascia": "media"
+  },
+  {
+   "nome": "Kappa",
+   "fascia": "media"
+  },
+  {
+   "nome": "Champion",
+   "fascia": "media"
+  },
+  {
+   "nome": "Jack & Jones",
+   "fascia": "media",
+   "alias": [
+    "JACK&JONES",
+    "JACK AND JONES"
+   ]
+  },
+  {
+   "nome": "Only",
+   "fascia": "media"
+  },
+  {
+   "nome": "Vero Moda",
+   "fascia": "media"
+  },
+  {
+   "nome": "Esprit",
+   "fascia": "media"
+  },
+  {
+   "nome": "Armani Exchange",
+   "fascia": "media"
+  },
+  {
+   "nome": "Levi's",
+   "fascia": "media",
+   "alias": [
+    "LEVIS",
+    "LEVI STRAUSS"
+   ]
+  },
+  {
+   "nome": "Wrangler",
+   "fascia": "media"
+  },
+  {
+   "nome": "Lee",
+   "fascia": "media"
+  },
+  {
+   "nome": "Skechers",
+   "fascia": "media"
+  },
+  {
+   "nome": "Crocs",
+   "fascia": "media"
+  },
+  {
+   "nome": "Clarks",
+   "fascia": "media"
+  },
+  {
+   "nome": "Motivi",
+   "fascia": "media"
+  },
+  {
+   "nome": "Oysho",
+   "fascia": "media"
+  },
+  {
+   "nome": "Intimissimi",
+   "fascia": "media"
+  },
+  {
+   "nome": "Yamamay",
+   "fascia": "media"
+  },
+  {
+   "nome": "Carpisa",
+   "fascia": "media"
+  },
+  {
+   "nome": "Fossil",
+   "fascia": "media"
+  },
+  {
+   "nome": "Pandora",
+   "fascia": "media"
+  },
+  {
+   "nome": "Swatch",
+   "fascia": "media"
+  },
+  {
+   "nome": "Massimo Dutti",
+   "fascia": "premium"
+  },
+  {
+   "nome": "COS",
+   "fascia": "premium"
+  },
+  {
+   "nome": "& Other Stories",
+   "fascia": "premium",
+   "alias": [
+    "OTHER STORIES"
+   ]
+  },
+  {
+   "nome": "Tommy Hilfiger",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Calvin Klein",
+   "fascia": "premium",
+   "alias": [
+    "CK"
+   ]
+  },
+  {
+   "nome": "Lacoste",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Ralph Lauren",
+   "fascia": "premium",
+   "alias": [
+    "POLO RALPH LAUREN"
+   ]
+  },
+  {
+   "nome": "Hugo Boss",
+   "fascia": "premium",
+   "alias": [
+    "BOSS",
+    "HUGO"
+   ]
+  },
+  {
+   "nome": "Emporio Armani",
+   "fascia": "premium",
+   "alias": [
+    "EA7"
+   ]
+  },
+  {
+   "nome": "Diesel",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Liu Jo",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Pinko",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Twinset",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Max&Co.",
+   "fascia": "premium",
+   "alias": [
+    "MAX & CO",
+    "MAX&CO"
+   ]
+  },
+  {
+   "nome": "Weekend Max Mara",
+   "fascia": "premium",
+   "alias": [
+    "WEEKEND MAXMARA"
+   ]
+  },
+  {
+   "nome": "Napapijri",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Woolrich",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Barbour",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Timberland",
+   "fascia": "premium"
+  },
+  {
+   "nome": "The North Face",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Patagonia",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Columbia",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Fred Perry",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Paul Smith",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Michael Kors",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Hogan",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Birkenstock",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Dr. Martens",
+   "fascia": "premium",
+   "alias": [
+    "DR MARTENS",
+    "DOC MARTENS"
+   ]
+  },
+  {
+   "nome": "UGG",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Lululemon",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Peuterey",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Herno",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Sandro",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Maje",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Furla",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Coccinelle",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Ray-Ban",
+   "fascia": "premium"
+  },
+  {
+   "nome": "Gucci",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Prada",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Louis Vuitton",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Dior",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Chanel",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Versace",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Dolce & Gabbana",
+   "fascia": "lusso",
+   "alias": [
+    "DOLCE&GABBANA",
+    "D&G"
+   ]
+  },
+  {
+   "nome": "Valentino",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Fendi",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Burberry",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Saint Laurent",
+   "fascia": "lusso",
+   "alias": [
+    "YSL",
+    "YVES SAINT LAURENT"
+   ]
+  },
+  {
+   "nome": "Balenciaga",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Max Mara",
+   "fascia": "lusso",
+   "alias": [
+    "MAXMARA"
+   ]
+  },
+  {
+   "nome": "Giorgio Armani",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Bottega Veneta",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Hermès",
+   "fascia": "lusso",
+   "alias": [
+    "HERMES"
+   ]
+  },
+  {
+   "nome": "Miu Miu",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Celine",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Moncler",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Stone Island",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Golden Goose",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Tod's",
+   "fascia": "lusso",
+   "alias": [
+    "TODS"
+   ]
+  },
+  {
+   "nome": "Off-White",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Loewe",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Givenchy",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Brunello Cucinelli",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Loro Piana",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Ermenegildo Zegna",
+   "fascia": "lusso",
+   "alias": [
+    "ZEGNA"
+   ]
+  },
+  {
+   "nome": "Salvatore Ferragamo",
+   "fascia": "lusso",
+   "alias": [
+    "FERRAGAMO"
+   ]
+  },
+  {
+   "nome": "Etro",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Missoni",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Moschino",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Alexander McQueen",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Jimmy Choo",
+   "fascia": "lusso"
+  },
+  {
+   "nome": "Kenzo",
+   "fascia": "lusso"
+  }
+ ]
+}
