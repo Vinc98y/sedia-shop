@@ -1,0 +1,187 @@
+{
+  "formato": 1,
+  "aggiornato": "2026-11-29",
+  "avvisi": {},
+  "prodotti": [
+    {
+      "nome": {
+        "it": "Servetto",
+        "en": "Valet stand",
+        "es": "Galán de noche",
+        "fr": "Valet de chambre",
+        "de": "Herrendiener",
+        "pt": "Cabide de pé para fato"
+      },
+      "descrizione": {
+        "it": "Per i capi ancora buoni per uscire: giacca sulle spalle, pantaloni sulla barra, tutto prende aria.",
+        "en": "For clothes still fine to wear out: jacket on the shoulders, trousers on the bar, everything airs out.",
+        "es": "Para la ropa que aún sirve para salir: chaqueta en los hombros, pantalón en la barra, todo se airea.",
+        "fr": "Pour les vêtements encore bons pour sortir : veste sur les épaules, pantalon sur la barre, tout s'aère.",
+        "de": "Für Kleidung, die noch zum Ausgehen taugt: Jacke über die Schultern, Hose über die Stange, alles lüftet aus.",
+        "pt": "Para a roupa que ainda serve para sair: casaco nos ombros, calças na barra, tudo areja."
+      },
+      "categoria": "sedia",
+      "immagine": "icona:servetto",
+      "link": {
+        "it": "https://www.amazon.it/s?k=servetto+per+vestiti",
+        "en": "https://www.amazon.com/s?k=valet+stand+clothes",
+        "es": "https://www.amazon.es/s?k=gal%C3%A1n+de+noche",
+        "fr": "https://www.amazon.fr/s?k=valet+de+chambre+v%C3%AAtements",
+        "de": "https://www.amazon.de/s?k=herrendiener+kleidung",
+        "pt": "https://www.amazon.es/s?k=cabide+de+p%C3%A9+para+fato"
+      },
+      "negozio": "amazon",
+      "affiliato": false
+    },
+    {
+      "nome": {
+        "it": "Appendiabiti da terra",
+        "en": "Coat stand",
+        "es": "Perchero de pie",
+        "fr": "Portemanteau sur pied",
+        "de": "Garderobenständer",
+        "pt": "Bengaleiro de pé"
+      },
+      "descrizione": {
+        "it": "Più ganci, ognuno con il suo ruolo: uno per uscire, uno per lo sport.",
+        "en": "More hooks, each with its own job: one for going out, one for sport.",
+        "es": "Más ganchos, cada uno con su función: uno para salir, otro para el deporte.",
+        "fr": "Plus de crochets, chacun avec son rôle : un pour sortir, un pour le sport.",
+        "de": "Mehr Haken, jeder mit seiner Aufgabe: einer zum Ausgehen, einer für den Sport.",
+        "pt": "Mais ganchos, cada um com a sua função: um para sair, outro para o desporto."
+      },
+      "categoria": "sedia",
+      "immagine": "icona:terra",
+      "link": {
+        "it": "https://www.amazon.it/s?k=appendiabiti+da+terra",
+        "en": "https://www.amazon.com/s?k=coat+stand",
+        "es": "https://www.amazon.es/s?k=perchero+de+pie",
+        "fr": "https://www.amazon.fr/s?k=portemanteau+sur+pied",
+        "de": "https://www.amazon.de/s?k=garderobenst%C3%A4nder",
+        "pt": "https://www.amazon.es/s?k=bengaleiro+de+p%C3%A9"
+      },
+      "negozio": "amazon",
+      "affiliato": false
+    },
+    {
+      "nome": {
+        "it": "Stender con ruote",
+        "en": "Rolling rack",
+        "es": "Burro con ruedas",
+        "fr": "Portant à roulettes",
+        "de": "Kleiderständer mit Rollen",
+        "pt": "Arara com rodas"
+      },
+      "descrizione": {
+        "it": "Quando la sedia trabocca: una barra aperta lontana dai vestiti puliti.",
+        "en": "When the chair overflows: an open rail away from the clean clothes.",
+        "es": "Cuando la silla rebosa: una barra abierta lejos de la ropa limpia.",
+        "fr": "Quand la chaise déborde : une barre ouverte loin des vêtements propres.",
+        "de": "Wenn der Stuhl überquillt: eine offene Stange weit weg von der sauberen Kleidung.",
+        "pt": "Quando a cadeira transborda: uma barra aberta longe da roupa lavada."
+      },
+      "categoria": "sedia",
+      "immagine": "icona:stender",
+      "link": {
+        "it": "https://www.amazon.it/s?k=stender+appendiabiti+con+ruote",
+        "en": "https://www.amazon.com/s?k=rolling+clothes+rack",
+        "es": "https://www.amazon.es/s?k=burro+perchero+con+ruedas",
+        "fr": "https://www.amazon.fr/s?k=portant+%C3%A0+v%C3%AAtements+%C3%A0+roulettes",
+        "de": "https://www.amazon.de/s?k=kleiderst%C3%A4nder+mit+rollen",
+        "pt": "https://www.amazon.es/s?k=arara+de+roupa+com+rodas"
+      },
+      "negozio": "amazon",
+      "affiliato": false
+    },
+    {
+      "nome": {
+        "it": "Ganci da parete",
+        "en": "Wall hooks",
+        "es": "Ganchos de pared",
+        "fr": "Patères murales",
+        "de": "Wandhaken",
+        "pt": "Ganchos de parede"
+      },
+      "descrizione": {
+        "it": "Il più economico e non occupa spazio: anche dietro la porta.",
+        "en": "The cheapest and takes no space: even behind the door.",
+        "es": "Lo más barato y no ocupa espacio: incluso detrás de la puerta.",
+        "fr": "Le moins cher et il ne prend pas de place : même derrière la porte.",
+        "de": "Am günstigsten und braucht keinen Platz: auch hinter der Tür.",
+        "pt": "O mais barato e não ocupa espaço: até atrás da porta."
+      },
+      "categoria": "sedia",
+      "immagine": "icona:ganci",
+      "link": {
+        "it": "https://www.amazon.it/s?k=ganci+appendiabiti+da+parete",
+        "en": "https://www.amazon.com/s?k=wall+coat+hooks",
+        "es": "https://www.amazon.es/s?k=ganchos+perchero+de+pared",
+        "fr": "https://www.amazon.fr/s?k=pat%C3%A8res+murales",
+        "de": "https://www.amazon.de/s?k=wandhaken+garderobe",
+        "pt": "https://www.amazon.es/s?k=ganchos+de+parede+para+roupa"
+      },
+      "negozio": "amazon",
+      "affiliato": false
+    },
+    {
+      "nome": "Vinted",
+      "categoria": "vendere",
+      "immagine": "",
+      "link": {
+        "it": "https://www.vinted.it/",
+        "en": "https://www.vinted.com/",
+        "es": "https://www.vinted.es/",
+        "fr": "https://www.vinted.fr/",
+        "de": "https://www.vinted.de/",
+        "pt": "https://www.vinted.pt/"
+      },
+      "negozio": "vinted",
+      "affiliato": false
+    },
+    {
+      "nome": "Amazon",
+      "categoria": "cerca",
+      "immagine": "",
+      "link": {
+        "it": "https://www.amazon.it/s?k={cerca}",
+        "en": "https://www.amazon.com/s?k={cerca}",
+        "es": "https://www.amazon.es/s?k={cerca}",
+        "fr": "https://www.amazon.fr/s?k={cerca}",
+        "de": "https://www.amazon.de/s?k={cerca}",
+        "pt": "https://www.amazon.es/s?k={cerca}"
+      },
+      "negozio": "amazon",
+      "affiliato": false
+    },
+    {
+      "nome": "Zalando",
+      "categoria": "cerca",
+      "immagine": "",
+      "link": {
+        "it": "https://www.zalando.it/catalogo/?q={cerca}",
+        "en": "https://www.zalando.co.uk/catalog/?q={cerca}",
+        "es": "https://www.zalando.es/catalogo/?q={cerca}",
+        "fr": "https://www.zalando.fr/catalogue/?q={cerca}",
+        "de": "https://www.zalando.de/katalog/?q={cerca}",
+        "pt": "https://www.zalando.es/catalogo/?q={cerca}"
+      },
+      "negozio": "zalando",
+      "affiliato": false
+    },
+    {
+      "nome": "Vinted",
+      "categoria": "cerca",
+      "immagine": "",
+      "link": {
+        "it": "https://www.vinted.it/catalog?search_text={cerca}",
+        "en": "https://www.vinted.com/catalog?search_text={cerca}",
+        "es": "https://www.vinted.es/catalog?search_text={cerca}",
+        "fr": "https://www.vinted.fr/catalog?search_text={cerca}",
+        "de": "https://www.vinted.de/catalog?search_text={cerca}",
+        "pt": "https://www.vinted.pt/catalog?search_text={cerca}"
+      },
+      "negozio": "vinted",
+      "affiliato": false
+    }
+  ]
+}
