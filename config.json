@@ -1,4 +1,5 @@
 {
   "formato": 1,
-  "meteo_automatico": true
+  "meteo_automatico": true,
+  "link_play_store": "https://play.google.com/store/apps/details?id=it.giuseppe.sedia"
 }
