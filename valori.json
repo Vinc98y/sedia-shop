@@ -5,7 +5,7 @@
  "note": "Prezzi indicativi in euro: prezzo tipico in negozio a nuovo per fascia di marca e categoria. Prima versione stimata, controllata il 29/11/2026 su un campione di prezzi reali (vedi docs/guida-valori.md).",
  "prezzi": {
   "tshirt": {
-   "economica": [
+   "accessibile": [
     3,
     12
    ],
@@ -23,7 +23,7 @@
    ]
   },
   "camicia": {
-   "economica": [
+   "accessibile": [
     12,
     30
    ],
@@ -41,7 +41,7 @@
    ]
   },
   "maglia": {
-   "economica": [
+   "accessibile": [
     15,
     35
    ],
@@ -59,7 +59,7 @@
    ]
   },
   "blazer": {
-   "economica": [
+   "accessibile": [
     30,
     70
    ],
@@ -77,7 +77,7 @@
    ]
   },
   "vestito": {
-   "economica": [
+   "accessibile": [
     15,
     40
    ],
@@ -95,7 +95,7 @@
    ]
   },
   "pantaloni": {
-   "economica": [
+   "accessibile": [
     15,
     40
    ],
@@ -113,7 +113,7 @@
    ]
   },
   "eleganti": {
-   "economica": [
+   "accessibile": [
     20,
     45
    ],
@@ -131,7 +131,7 @@
    ]
   },
   "gonna": {
-   "economica": [
+   "accessibile": [
     10,
     30
    ],
@@ -149,7 +149,7 @@
    ]
   },
   "giacca": {
-   "economica": [
+   "accessibile": [
     30,
     80
    ],
@@ -167,7 +167,7 @@
    ]
   },
   "scarpe": {
-   "economica": [
+   "accessibile": [
     15,
     45
    ],
@@ -185,7 +185,7 @@
    ]
   },
   "accessori": {
-   "economica": [
+   "accessibile": [
     5,
     20
    ],
@@ -225,7 +225,7 @@
   "lusso": 1.6,
   "premium": 1.15,
   "media": 0.9,
-  "economica": 0.5,
+  "accessibile": 0.5,
   "sconosciuta": 0.85
  },
  "anni": {
@@ -235,11 +235,11 @@
  "marche": [
   {
    "nome": "Primark",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "H&M",
-   "fascia": "economica",
+   "fascia": "accessibile",
    "alias": [
     "H & M",
     "HM"
@@ -247,71 +247,71 @@
   },
   {
    "nome": "Shein",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Terranova",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Pepco",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Kiabi",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "OVS",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Piazza Italia",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Decathlon",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "C&A",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "New Yorker",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Takko",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Deichmann",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Tezenis",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Alcott",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Upim",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Sinsay",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Bershka",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Pull&Bear",
-   "fascia": "economica",
+   "fascia": "accessibile",
    "alias": [
     "PULL & BEAR",
     "PULL AND BEAR"
@@ -319,15 +319,15 @@
   },
   {
    "nome": "Stradivarius",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Calzedonia",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Bata",
-   "fascia": "economica"
+   "fascia": "accessibile"
   },
   {
    "nome": "Zara",
