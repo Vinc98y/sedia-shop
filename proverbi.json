@@ -1,0 +1,857 @@
+{
+ "formato": 1,
+ "aggiornato": "2026-11-30",
+ "note": "Proverbi popolari tradizionali su tempo, stagioni e vestiti, per lingua (non traduzioni). 'mesi': mesi in cui ha senso (1-12), facoltativo. 'meteo': tempo del giorno (freddo, mite, caldo, pioggia), facoltativo. Senza 'mesi' e 'meteo' vale sempre.",
+ "proverbi": {
+  "it": [
+   {
+    "testo": "Aprile, non ti scoprire.",
+    "mesi": [
+     4
+    ]
+   },
+   {
+    "testo": "Rosso di sera, bel tempo si spera."
+   },
+   {
+    "testo": "Cielo a pecorelle, acqua a catinelle.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Marzo pazzerello, guarda il sole e prendi l'ombrello.",
+    "mesi": [
+     3
+    ]
+   },
+   {
+    "testo": "Aprile, ogni goccia un barile.",
+    "mesi": [
+     4
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "L'estate di San Martino dura tre giorni e un pochino.",
+    "mesi": [
+     11
+    ]
+   },
+   {
+    "testo": "Per i Santi, manicotto e guanti.",
+    "mesi": [
+     11
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Per la Candelora, dall'inverno siamo fora; ma se piove o tira vento, nell'inverno siamo dentro.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "Sotto la neve pane, sotto la pioggia fame.",
+    "mesi": [
+     12,
+     1,
+     2
+    ]
+   },
+   {
+    "testo": "Natale col sole, Pasqua col tizzone.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "Gennaio secco, massaio ricco.",
+    "mesi": [
+     1
+    ]
+   },
+   {
+    "testo": "Febbraio, febbraietto, corto e maledetto.",
+    "mesi": [
+     2
+    ],
+    "meteo": [
+     "freddo",
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Santa Lucia, il giorno più corto che ci sia.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "Di marzo, chi non ha scarpe vada scalzo.",
+    "mesi": [
+     3
+    ]
+   },
+   {
+    "testo": "Aria rossa, o piove o soffia.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Nebbia bassa, bel tempo lascia.",
+    "meteo": [
+     "mite"
+    ]
+   },
+   {
+    "testo": "Agosto, moglie mia non ti conosco.",
+    "mesi": [
+     8
+    ],
+    "meteo": [
+     "caldo"
+    ]
+   },
+   {
+    "testo": "Giugno, la falce in pugno.",
+    "mesi": [
+     6
+    ]
+   },
+   {
+    "testo": "Ottobre piovoso, campo prosperoso.",
+    "mesi": [
+     10
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Anno di neve, anno di bene.",
+    "mesi": [
+     12,
+     1,
+     2
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Settembre, l'uva è fatta e il fico pende.",
+    "mesi": [
+     9
+    ]
+   },
+   {
+    "testo": "Marzo asciutto, aprile bagnato, beato il contadino che ha seminato.",
+    "mesi": [
+     3,
+     4
+    ]
+   }
+  ],
+  "en": [
+   {
+    "testo": "Ne'er cast a clout till May be out.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "Red sky at night, shepherd's delight; red sky in the morning, shepherd's warning."
+   },
+   {
+    "testo": "April showers bring May flowers.",
+    "mesi": [
+     4
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "March comes in like a lion and goes out like a lamb.",
+    "mesi": [
+     3
+    ]
+   },
+   {
+    "testo": "Mackerel sky and mares' tails make lofty ships carry low sails.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Rain before seven, fine by eleven.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "When the wind is in the east, 'tis neither good for man nor beast.",
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Evening red and morning grey, two sure signs of one fine day."
+   },
+   {
+    "testo": "A cold April the barn will fill.",
+    "mesi": [
+     4
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "If Candlemas Day be fair and bright, winter will have another flight.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "St Swithin's Day if thou dost rain, for forty days it will remain.",
+    "mesi": [
+     7
+    ]
+   },
+   {
+    "testo": "When the dew is on the grass, rain will never come to pass.",
+    "meteo": [
+     "mite",
+     "caldo"
+    ]
+   },
+   {
+    "testo": "Rainbow in the morning gives you fair warning.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "A sunshiny shower won't last half an hour.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Onion skin very thin, mild winter coming in.",
+    "mesi": [
+     10,
+     11
+    ]
+   },
+   {
+    "testo": "Cold hands, warm heart.",
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Oak before ash, we're in for a splash; ash before oak, we're in for a soak.",
+    "mesi": [
+     5
+    ]
+   },
+   {
+    "testo": "One swallow does not make a summer.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "Make hay while the sun shines.",
+    "mesi": [
+     6,
+     7,
+     8
+    ],
+    "meteo": [
+     "caldo"
+    ]
+   },
+   {
+    "testo": "It never rains but it pours.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Clear moon, frost soon.",
+    "meteo": [
+     "freddo"
+    ]
+   }
+  ],
+  "es": [
+   {
+    "testo": "Hasta el cuarenta de mayo no te quites el sayo.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "En abril, aguas mil.",
+    "mesi": [
+     4
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Marzo ventoso y abril lluvioso sacan a mayo florido y hermoso.",
+    "mesi": [
+     3
+    ]
+   },
+   {
+    "testo": "Una golondrina no hace verano.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "Cielo empedrado, suelo mojado.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Cielo aborregado, a los tres días mojado.",
+    "meteo": [
+     "mite"
+    ]
+   },
+   {
+    "testo": "Año de nieves, año de bienes.",
+    "mesi": [
+     12,
+     1,
+     2
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Agua de mayo, pan para todo el año.",
+    "mesi": [
+     5
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Por San Blas, la cigüeña verás.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "Febrerillo el loco, un día peor que otro.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "En enero se hiela el agua en el puchero.",
+    "mesi": [
+     1
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Por Santa Lucía mengua la noche y crece el día.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "Junio, hoz en puño.",
+    "mesi": [
+     6
+    ]
+   },
+   {
+    "testo": "Agosto, frío en rostro.",
+    "mesi": [
+     8
+    ]
+   },
+   {
+    "testo": "Septiembre, o seca las fuentes o se lleva los puentes.",
+    "mesi": [
+     9
+    ]
+   },
+   {
+    "testo": "En octubre, de la sombra huye.",
+    "mesi": [
+     10
+    ]
+   },
+   {
+    "testo": "Por los Santos, nieve en los altos.",
+    "mesi": [
+     11
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Después de la tormenta viene la calma.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Cuando marzo mayea, mayo marcea.",
+    "mesi": [
+     3,
+     5
+    ]
+   },
+   {
+    "testo": "Nunca llueve a gusto de todos.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Al mal tiempo, buena cara."
+   }
+  ],
+  "fr": [
+   {
+    "testo": "En avril, ne te découvre pas d'un fil ; en mai, fais ce qu'il te plaît.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "Après la pluie, le beau temps.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Mars venteux, avril pluvieux, font le mai gai et gracieux.",
+    "mesi": [
+     3
+    ]
+   },
+   {
+    "testo": "Une hirondelle ne fait pas le printemps.",
+    "mesi": [
+     3,
+     4
+    ]
+   },
+   {
+    "testo": "Noël au balcon, Pâques au tison.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "À la Sainte-Catherine, tout bois prend racine.",
+    "mesi": [
+     11
+    ]
+   },
+   {
+    "testo": "À la Chandeleur, l'hiver se meurt ou prend vigueur.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "Quand la Chandeleur est claire, l'hiver est par derrière.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "Pluie du matin n'arrête pas le pèlerin.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Quand il pleut à la Saint-Médard, il pleut quarante jours plus tard.",
+    "mesi": [
+     6
+    ]
+   },
+   {
+    "testo": "Petite pluie abat grand vent.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Rouge au soir, blanc au matin, c'est la journée du pèlerin."
+   },
+   {
+    "testo": "Arc-en-ciel du matin, pluie en chemin ; arc-en-ciel du soir, beau temps à prévoir.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Janvier d'eau chiche fait le paysan riche.",
+    "mesi": [
+     1
+    ]
+   },
+   {
+    "testo": "Brouillard en novembre, l'hiver sera tendre.",
+    "mesi": [
+     11
+    ]
+   },
+   {
+    "testo": "Février, le plus court des mois, est de tous le pire à la fois.",
+    "mesi": [
+     2
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Saint Mamert, saint Pancrace et saint Servais sont toujours des saints de glace.",
+    "mesi": [
+     5
+    ]
+   },
+   {
+    "testo": "À la Saint-Martin, l'hiver est en chemin.",
+    "mesi": [
+     11
+    ]
+   },
+   {
+    "testo": "Juin bien fleuri, vrai paradis.",
+    "mesi": [
+     6
+    ]
+   },
+   {
+    "testo": "En août et en vendanges, il n'y a ni fêtes ni dimanches.",
+    "mesi": [
+     8,
+     9
+    ]
+   },
+   {
+    "testo": "Septembre se nomme le mai de l'automne.",
+    "mesi": [
+     9
+    ]
+   }
+  ],
+  "de": [
+   {
+    "testo": "April, April, der macht, was er will.",
+    "mesi": [
+     4
+    ]
+   },
+   {
+    "testo": "Es gibt kein schlechtes Wetter, nur falsche Kleidung."
+   },
+   {
+    "testo": "Morgenrot, schlecht Wetter droht; Abendrot, Gutwetterbot'."
+   },
+   {
+    "testo": "Eine Schwalbe macht noch keinen Sommer.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "Ist der Januar hell und weiß, wird der Sommer sicher heiß.",
+    "mesi": [
+     1
+    ]
+   },
+   {
+    "testo": "Lichtmess im Klee, Ostern im Schnee.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "Märzenschnee tut den Saaten weh.",
+    "mesi": [
+     3
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Mai kühl und nass füllt dem Bauern Scheun' und Fass.",
+    "mesi": [
+     5
+    ]
+   },
+   {
+    "testo": "Pankraz, Servaz, Bonifaz machen erst dem Sommer Platz.",
+    "mesi": [
+     5
+    ]
+   },
+   {
+    "testo": "Regnet's am Siebenschläfertag, es noch sieben Wochen regnen mag.",
+    "mesi": [
+     6,
+     7
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Kräht der Hahn auf dem Mist, ändert sich das Wetter oder es bleibt, wie es ist."
+   },
+   {
+    "testo": "Grüne Weihnachten, weiße Ostern.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "Was der August nicht kocht, lässt der September ungebraten.",
+    "mesi": [
+     8,
+     9
+    ]
+   },
+   {
+    "testo": "Septemberregen ist dem Bauern gelegen.",
+    "mesi": [
+     9
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Oktober rau, Januar flau.",
+    "mesi": [
+     10
+    ]
+   },
+   {
+    "testo": "Wie's Wetter an Kathrein, so wird's auch im Februar sein.",
+    "mesi": [
+     11
+    ]
+   },
+   {
+    "testo": "Dezember kalt mit Schnee gibt Korn auf jeder Höh'.",
+    "mesi": [
+     12
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Nach Regen kommt Sonnenschein.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Wenn die Schwalben niedrig fliegen, werden wir bald Regen kriegen.",
+    "meteo": [
+     "mite",
+     "caldo"
+    ]
+   },
+   {
+    "testo": "Im Juli muss vor Hitze braten, was im September soll geraten.",
+    "mesi": [
+     7
+    ],
+    "meteo": [
+     "caldo"
+    ]
+   },
+   {
+    "testo": "Februar mit Frost und Wind macht die Ostertage lind.",
+    "mesi": [
+     2
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   }
+  ],
+  "pt": [
+   {
+    "testo": "Até aos quarenta de maio, não tires o saio.",
+    "mesi": [
+     4,
+     5
+    ]
+   },
+   {
+    "testo": "Em abril, águas mil.",
+    "mesi": [
+     4
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Março, marçagão: manhã de inverno, tarde de verão.",
+    "mesi": [
+     3
+    ]
+   },
+   {
+    "testo": "Uma andorinha não faz a primavera.",
+    "mesi": [
+     3,
+     4
+    ]
+   },
+   {
+    "testo": "Céu pedrento, chuva ou vento.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Ano de nevão, ano de pão.",
+    "mesi": [
+     12,
+     1,
+     2
+    ],
+    "meteo": [
+     "freddo"
+    ]
+   },
+   {
+    "testo": "Fevereiro quente traz o diabo no ventre.",
+    "mesi": [
+     2
+    ]
+   },
+   {
+    "testo": "Janeiro frio e molhado enche a tulha e farta o gado.",
+    "mesi": [
+     1
+    ]
+   },
+   {
+    "testo": "Junho calmoso, ano formoso.",
+    "mesi": [
+     6
+    ]
+   },
+   {
+    "testo": "Pelo São João, a sardinha pinga no pão.",
+    "mesi": [
+     6
+    ]
+   },
+   {
+    "testo": "Em agosto, sardinhas e mosto.",
+    "mesi": [
+     8
+    ]
+   },
+   {
+    "testo": "Setembro molhado, figo estragado.",
+    "mesi": [
+     9
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Verão de São Martinho são três dias e mais um bocadinho.",
+    "mesi": [
+     11
+    ]
+   },
+   {
+    "testo": "Em outubro, sê prudente: guarda pão e semente.",
+    "mesi": [
+     10
+    ]
+   },
+   {
+    "testo": "Natal ao soalheiro, Páscoa ao fumeiro.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "Depois da tempestade vem a bonança.",
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Abril frio e molhado enche o celeiro e farta o gado.",
+    "mesi": [
+     4
+    ]
+   },
+   {
+    "testo": "Cada coisa a seu tempo, e os nabos no Advento.",
+    "mesi": [
+     12
+    ]
+   },
+   {
+    "testo": "Maio pardo, ano farto.",
+    "mesi": [
+     5
+    ]
+   },
+   {
+    "testo": "Chuva de São João tira o vinho e não dá pão.",
+    "mesi": [
+     6
+    ],
+    "meteo": [
+     "pioggia"
+    ]
+   },
+   {
+    "testo": "Quem vai ao mar avia-se em terra."
+   }
+  ]
+ }
+}
